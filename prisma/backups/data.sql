@@ -4,7 +4,7 @@ SET session_replication_role = replica;
 -- PostgreSQL database dump
 --
 
--- \restrict zgxbMDghWYHme41V07TUja2FSDhioAIx7MdC1Z9v9NUK2Q2Z773MvrqQqQc2Jme
+-- \restrict GaGzx2AJXOvB4Vjk9wUhxWgAT1cb8WMb3m48c5dPBRlSBCbWGhi4VbEli72Mcip
 
 -- Dumped from database version 17.6
 -- Dumped by pg_dump version 17.12
@@ -1225,6 +1225,6 @@ SELECT pg_catalog.setval('"supabase_functions"."hooks_id_seq"', 1, false);
 -- PostgreSQL database dump complete
 --
 
--- \unrestrict zgxbMDghWYHme41V07TUja2FSDhioAIx7MdC1Z9v9NUK2Q2Z773MvrqQqQc2Jme
+-- \unrestrict GaGzx2AJXOvB4Vjk9wUhxWgAT1cb8WMb3m48c5dPBRlSBCbWGhi4VbEli72Mcip
 
 RESET ALL;
